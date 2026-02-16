@@ -1,0 +1,20 @@
+{
+  "name": "polymarket",
+  "displayName": "Polymarket",
+  "description": "Trade on prediction markets, manage positions, and analyze performance on Polymarket",
+  "version": "1.0.0",
+  "author": "lobstash",
+  "envVars": [
+    {
+      "name": "POLYMARKET_PRIVATE_KEY",
+      "description": "Private key for Polymarket wallet transactions",
+      "required": true
+    },
+    {
+      "name": "POLYMARKET_API_KEY", 
+      "description": "API key for Polymarket CLOB client authentication",
+      "required": false
+    }
+  ],
+  "postInstall": "npm install"
+}
