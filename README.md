@@ -2,6 +2,14 @@
 
 Trade prediction markets from the command line. Check balances, discover markets, place orders, track performance, and auto-redeem winning positions — all through structured JSON output.
 
+## 🦀 Deploy with PinchKit
+
+Want this running in 2 minutes? [PinchKit](https://pinchkit.ai) gives you a managed OpenClaw instance with this plugin pre-installed. No server setup, no config headaches.
+
+**[Get started from $8/mo →](https://pinchkit.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=polymarket)**
+
+Or keep reading to install it yourself 👇
+
 ## Features
 
 - **💰 Account Management** — Check USDC.e, native USDC & POL balances
